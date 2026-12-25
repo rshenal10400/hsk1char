@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+
+def build = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int
+
+android {
+    namespace 'io.github.rshenal10400.hsk1char'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'io.github.rshenal10400.hsk1char'
+        minSdk 24
+        targetSdk 34
+        versionCode build
+        versionName "1.0.${build}"
+    }
+    // The app's pages, data and audio live in /app at the top of the repo.
+    sourceSets.main.assets.srcDirs = [layout.buildDirectory.dir('web').get().asFile]
+    androidResources { noCompress 'mp3' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    // Public on purpose: it only lets a new APK install over an older one. Do not reuse it for a store release.
+    signingConfigs {
+        sideload { storeFile rootProject.file('sideload.keystore'); storePassword 'hsk1char'; keyAlias 'hsk1char'; keyPassword 'hsk1char' }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.sideload } }
+    lint { abortOnError true; checkReleaseBuilds true }
+}
+
+def web = tasks.register('copyWeb', Sync) {
+    from '../../app'
+    into layout.buildDirectory.dir('web/www')
+}
+tasks.named('preBuild') { dependsOn web }

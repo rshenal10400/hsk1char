@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">HSK 1 Characters</string>
+    <string name="channel">Daily reminder</string>
+    <string name="remind_title">Time for today\'s characters</string>
+    <string name="remind_text">Open the app for your new characters and reviews.</string>
+</resources>
