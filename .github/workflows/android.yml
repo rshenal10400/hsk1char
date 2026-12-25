@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.14.3' }
@@ -39,6 +39,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "v1.0.${{ github.run_number }}" hsk1char.apk --target "$GITHUB_SHA" --latest \
+          ffmpeg -v error -i shots/1-today.png -i shots/2-card.png -i shots/3-next.png -i shots/5-settings.png -filter_complex "hstack=4,scale=1600:-1" screenshots.png || { sudo apt-get install -qq imagemagick && convert shots/[1235]*.png +append -resize 1600x screenshots.png; }
+          gh release create "v1.0.${{ github.run_number }}" hsk1char.apk screenshots.png --target "$GITHUB_SHA" --latest \
             --title "HSK 1 Characters 1.0.${{ github.run_number }}" \
             --notes "Download **hsk1char.apk** below and open it on your phone. Installing over an older version keeps your progress."

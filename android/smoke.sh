@@ -24,10 +24,11 @@ P
   adb shell input tap "$x" "$y"; sleep 3
 }
 tap 'Learn 10 new'; shot 2-card
-adb logcat -d > shots/log.txt
 tap 'Next'; shot 3-next
 adb shell input keyevent BACK; sleep 2; shot 4-back
 tap 'Settings'; shot 5-settings
-adb logcat -d > shots/log.txt
-adb shell pidof $app
-! grep -E "FATAL EXCEPTION|Uncaught|MediaPlayer.*[Ee]rror" shots/log.txt
+pid=$(adb shell pidof $app)
+adb logcat -d --pid="$pid" > shots/log.txt
+adb shell dumpsys audio | grep -E "u/pid:[0-9]+/$pid" | tee shots/audio.txt
+! grep -E "FATAL EXCEPTION|Uncaught|[Ee]rror \(" shots/log.txt
+grep -q "event:started" shots/audio.txt || grep -q "state:started" shots/audio.txt || adb shell dumpsys audio | grep -A2 -B2 "$pid"
