@@ -149,7 +149,7 @@ function drawBook() {
   <div class="chs">${CH.map(c => {
     const o = isOpen(c.k), p = Math.floor(clarity(c) * 100), hd = c.k === PART1 + 1 ? '<h2>Part two</h2>' : '';
     if (!o) return hd + `<div class="cl"><b>Chapter ${c.k}</b><span>${c.k > PART1 && S.set.list === 'exam' ? 'Uses the 79 extra characters' : `Opens after day ${c.k}`}</span></div>`;
-    return hd + `<button class="cc" data-ch="${c.k}"><span class="ci">${scene(c, x => !!S.st[x])}</span><span class="ct"><b>${c.k ? c.k + '. ' : ''}${esc(c.t)}</b><span>${wasRead(c.k) ? p === 100 ? 'All clear' : p + '% clear' : c === nx ? 'New' : 'Not read yet'}</span></span></button>`;
+    return hd + `<button class="cc" data-ch="${c.k}"><span class="ci">${scene(c, x => !!S.st[x])}</span><span class="ct"><b>${c.k ? c.k + '. ' : ''}${esc(c.t)}</b><span>${wasRead(c.k) ? p === 100 ? 'All clear' : p + '% clear' : S.novel.pos[c.k] ? 'Keep reading' : c === nx ? 'New' : 'Not read yet'}</span></span></button>`;
   }).join('')}</div>`;
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-ch]'); if (b) openChapter(+b.dataset.ch); });

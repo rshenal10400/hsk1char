@@ -120,7 +120,7 @@ function drawToday() {
   const before = k - cs.filter(x => S.st[x.c]).length, n = Math.floor(before / per) + 1, total = Math.ceil(L.length / per);
   const nx = nextChapter(), begun = wasRead(0), pic = nx || CH[cs.length ? DAYOF[(left[0] || cs[cs.length - 1]).c] : CH.length - 1];
   const do_ = [];
-  if (nx) do_.push([nx.k ? `Read chapter ${nx.k}: ${esc(nx.t)}` : 'Start the story', () => openChapter(nx.k)]);
+  if (nx) do_.push([S.novel.pos[nx.k] ? `Keep reading: ${esc(nx.t)}` : nx.k ? `Read chapter ${nx.k}: ${esc(nx.t)}` : 'Start the story', () => openChapter(nx.k)]);
   if (rev.length) do_.push([`Review ${rev.length} character${rev.length > 1 ? 's' : ''}`, () => startReview(rev)]);
   if (left.length) do_.push([`${left.length < cs.length ? 'Continue: ' : 'Learn '}${left.length} new character${left.length > 1 ? 's' : ''}`, () => startLearn(left)]);
   else if (cs.length && k < L.length) do_.push([`Learn ${Math.min(per, L.length - k)} more today`, () => { S.today = { ...S.today, cs: L.filter(x => !S.st[x.c]).slice(0, per).map(x => x.c) }; save(); render(); }]);

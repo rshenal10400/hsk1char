@@ -6,6 +6,8 @@ An Android app for learning every HSK 3.0 Level 1 character, 10 a day, by readin
 
 **[Download the latest APK](https://github.com/rshenal10400/hsk1char/releases/latest/download/hsk1char.apk)**, open it on your phone, and allow installs from that source when Android asks. Needs Android 7 or newer. Installing over an older version keeps your progress.
 
+![Four screens: the first line you can't understand, chapter 6, the home screen on day 10, and a character card](docs/screens.jpg)
+
 ## The story
 
 You fall asleep in a tuk-tuk in Colombo and wake up in 汉字国, Hanzi Country, where a thing only exists if you know the character for it. You don't know any. On the first night an old woman tells you something important, and you can't understand a word.
