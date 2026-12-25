@@ -7,22 +7,28 @@ shot() { adb exec-out screencap -p > "shots/$1.png"; }
 adb install -r hsk1char.apk
 adb logcat -c
 adb shell am start -W -n $app/.MainActivity
-sleep 12; shot 1-today
-size=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1); w=${size%x*}; h=${size#*x}
-# "Learn 10 new characters": find it in the accessibility tree, WebView exposes its buttons there
-tap() {
-  adb shell uiautomator dump /sdcard/ui.xml >/dev/null; adb pull -q /sdcard/ui.xml shots/ui.xml
-  read -r x y < <(python3 - "$1" <<'P'
+sleep 12
+find_xy() {
+  python3 - "$1" <<'P'
 import re,sys
 t=open('shots/ui.xml',encoding='utf8').read()
 for n in re.findall(r'<node [^>]*>',t):
     if re.search(r'(text|content-desc)="[^"]*'+sys.argv[1],n):
         a=list(map(int,re.findall(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n)[0])); print((a[0]+a[2])//2,(a[1]+a[3])//2); break
-else: sys.exit('not on screen: '+sys.argv[1])
 P
-)
-  adb shell input tap "$x" "$y"; sleep 3
 }
+tap() {   # the WebView fills in its accessibility tree a little after it is first asked, so try a few times
+  local xy='' i
+  for i in $(seq 1 15); do
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 && adb pull -q /sdcard/ui.xml shots/ui.xml >/dev/null || true
+    [ -f shots/ui.xml ] && xy=$(find_xy "$1")
+    [ -n "$xy" ] && break
+    sleep 3
+  done
+  [ -n "$xy" ] || { echo "not on screen: $1"; grep -oE '(text|content-desc)="[^"]+"' shots/ui.xml | head -30; adb logcat -d | grep -E 'chromium|AndroidRuntime' | tail -20; exit 1; }
+  adb shell input tap $xy; sleep 3
+}
+tap 'Today'; shot 1-today
 tap 'Learn 10 new'; shot 2-card
 tap 'Next'; shot 3-next
 adb shell input keyevent BACK; sleep 2; shot 4-back
