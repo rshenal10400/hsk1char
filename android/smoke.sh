@@ -28,13 +28,17 @@ tap() {   # the WebView fills in its accessibility tree a little after it is fir
   [ -n "$xy" ] || { echo "not on screen: $1"; grep -oE '(text|content-desc)="[^"]+"' shots/ui.xml | head -30; adb logcat -d | grep -E 'chromium|AndroidRuntime' | tail -20; exit 1; }
   adb shell input tap $xy; sleep 3
 }
-tap 'Today'; shot 1-today
-tap 'Learn 10 new'; shot 2-card
-tap 'Next'; shot 3-next
-adb shell input keyevent BACK; sleep 2; shot 4-back
-tap 'Settings'; shot 5-settings
+tap 'Start the story'; shot 1-prologue
+for i in 1 2 3 4 5 6 7 8; do tap 'Next'; done; shot 2-mist          # the first line spoken in the mist
+sleep 3
+adb shell input keyevent BACK; sleep 2; shot 3-home
+tap 'Learn 10 new'; shot 4-card
+tap 'Next'
+adb shell input keyevent BACK; sleep 2
+tap 'Story'; shot 5-story
+tap 'Settings'; shot 6-settings
 pid=$(adb shell pidof $app)
 adb logcat -d --pid="$pid" > shots/log.txt
 adb shell dumpsys audio | grep -E "u/pid:[0-9]+/$pid" | tee shots/audio.txt
-! grep -E "FATAL EXCEPTION|Uncaught|[Ee]rror \(" shots/log.txt
-grep -q "event:started" shots/audio.txt || grep -q "state:started" shots/audio.txt || adb shell dumpsys audio | grep -A2 -B2 "$pid"
+if grep -E "FATAL EXCEPTION|Uncaught|murmur failed|[Ee]rror \\(" shots/log.txt; then echo "the app logged an error"; exit 1; fi
+grep -q "murmur ok" shots/log.txt || { echo "the muffled voice never played"; exit 1; }

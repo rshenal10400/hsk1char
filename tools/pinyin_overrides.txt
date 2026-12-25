@@ -139,3 +139,13 @@
 孩子们=háizimen
 谁=shéi
 关系=guānxi
+斯里兰卡=Sīlǐlánkǎ
+汉字国=Hànzìguó
+听不明白=tīng bu míngbai
+听明白=tīng míngbai
+听不见=tīng bu jiàn
+看不见=kàn bu jiàn
+看看=kànkan
+说说=shuōshuo
+天上=tiān shang
+第八百=dì-bābǎi

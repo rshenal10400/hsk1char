@@ -1,0 +1,21 @@
+{
+"wo":   {"zh":["我"],"en":"Me","c":"我","col":"#b3372c","v":"hero"},
+"xing": {"zh":["星星","妹妹"],"en":"The girl","c":"星","col":"#a86400","v":"star"},
+"nai":  {"zh":["奶奶"],"en":"The old woman","c":"奶","col":"#6b4a7d","v":"grandma"},
+"ma":   {"zh":["妈妈"],"en":"A tall shape","c":"妈","col":"#a8456a","v":"mom"},
+"ba":   {"zh":["爸爸"],"en":"A wide shape","c":"爸","col":"#75563a","v":"dad"},
+"ge":   {"zh":["哥哥"],"en":"A sulking shape","c":"哥","col":"#3f6b2f","v":"brother"},
+"shi":  {"zh":["白老师","老师"],"en":"The teacher","c":"师","col":"#2a5a8c","v":"teacher"},
+"mei":  {"zh":["没有先生","没有"],"en":"The man in the long coat","c":"没","col":"#24292b","v":"none"},
+"zheng":{"zh":["正"],"en":"Zhèng","c":"正","col":"#24292b","v":"none"},
+"mao":  {"zh":["猫"],"en":"Something","c":"猫","col":"#5d6a72","v":"cat","need":"猫"},
+"siji": {"zh":["爷爷"],"en":"The driver","c":"爷","col":"#1d6a4b","v":"driver"},
+"yi":   {"zh":["医生"],"en":"The doctor","c":"医","col":"#2f7f86","v":"doctor"},
+"nv":   {"zh":["女士"],"en":"The clerk","c":"士","col":"#7a5c1e","v":"clerk"},
+"nan":  {"zh":["男孩"],"en":"A boy","c":"男","col":"#46705c","v":"boy"},
+"hai":  {"zh":["孩子们"],"en":"The children","c":"孩","col":"#46705c","v":"kids"},
+"amma": {"zh":[],"en":"Amma","c":"妈","col":"#8c2f39","v":"amma"},
+"guan": {"zh":[],"en":"The librarian","c":"馆","col":"#4a5a8c","v":"librarian"},
+"kao":  {"zh":[],"en":"The examiner","c":"考","col":"#5a4632","v":"examiner"},
+"sign": {"zh":[],"en":"","c":"","col":"","v":"hero"}
+}

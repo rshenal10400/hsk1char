@@ -32,6 +32,7 @@ public class MainActivity extends Activity {
         TYPES.put("css", "text/css");
         TYPES.put("js", "text/javascript");
         TYPES.put("png", "image/png");
+        TYPES.put("mp3", "audio/mpeg");
     }
 
     private WebView web;
@@ -48,6 +49,7 @@ public class MainActivity extends Activity {
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
+        s.setMediaPlaybackRequiresUserGesture(false);
         web.setWebViewClient(new Client());
         web.addJavascriptInterface(new Bridge(), "Native");
         web.loadUrl("https://" + HOST + "/index.html");
@@ -78,6 +80,12 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void play(String id, float rate) {
             if (id.matches("[a-z0-9]+")) runOnUiThread(() -> playClip(id, rate));
+        }
+
+        /** The page plays half-understood lines itself, through a filter, so it needs to be able to stop this player. */
+        @JavascriptInterface
+        public void hush() {
+            runOnUiThread(MainActivity.this::stop);
         }
 
         @JavascriptInterface

@@ -1,0 +1,961 @@
+# 我在汉字国. Format:
+#   ## number | title | background mood | the day's characters in the order the picture places them
+#   > English narration          * note from the app
+#   name: Chinese | English      a line made only of characters learned by that day
+#   ~name: Chinese | English     a line the reader can't fully read yet (the checker insists on at least one unknown character)
+#   = Chinese | English          a sign or a letter
+#   !字 | prompt                 the reader writes the character      !!字 = from memory
+#   @n                           replay sentence n of the old woman's message
+
+## 0 | The wrong turn | road rain |
+> It was raining in Colombo. The useful kind of rain, the kind that cancels meetings.
+> I got into a tuk-tuk, said "home", and fell asleep. That was my first mistake.
+> When I woke up, the rain had stopped. So had the road, the street lights and Colombo.
+> There was only mist.
+> I got out to look. That was my second mistake. The tuk-tuk turned round and left without me.
+> I tried to see the driver's face as he went by. There was nothing there to see.
+> Then somebody took hold of my sleeve.
+> It was an old woman. I could see her about as well as you can see your own breath. She looked at me for a long time. Then she spoke, slowly, the way people speak when it matters.
+~nai: 孩子 ， 你好 。 你 想 回家 ， 对 吗 ？ | Hello, child. You want to go home, don't you?
+~nai: 那个 车 天天 下午 两 点钟 到 学校 外边 。 坐 那个 车 ， 可以 回家 。 | That car comes to the school gate every afternoon at two o'clock. Take it, and you can go home.
+~nai: 你 现在 听不明白 ， 没关系 。 | You can't understand me now. It doesn't matter.
+~nai: 天天 学 十 个 汉字 。 学会 了 ， 再 来 听 我 说 的 话 。 | Learn ten characters every day. When you know them, come back and listen to what I said.
+~nai: 你 不 是 外人 。 这儿 也 是 你 的 家 。 | You are not an outsider. This is your home too.
+> I said I was sorry, I didn't understand. I said it in all three of my languages.
+> She patted my hand. Then she looked down at my hand, and so did I.
+> It was turning into smoke.
+> That's how it works here, I found out later. In this country a thing only exists if you know the character for it.
+> I didn't know any. Not even the one for me.
+
+## 1 | Me | room dim | 我你他她们好是您不吗
+> I woke up in a room. I think it was a room. Grey floor, grey lumps, grey me.
+> A girl was sitting in front of me, or the outline of a girl. She held up a piece of paper with one character on it.
+~xing: 你 看 ， 这 是 “ 我 ” 。 你 写 ！ | Look, this is "me". Write it!
+> She pointed at the paper. She pointed at my chest. She pointed at the paper again, harder.
+!我 | Write 我, "me", before the rest of you goes.
+> The strokes hung in the air, black and wet. Then my hands came back. Then the rest of me, roughly in order.
+wo: 我 …… 我 是 我 ！ | I… I'm me!
+xing: 你好 ！ | Hello!
+* Tap a stamp to hear the line again. Tap a word to look it up. Whatever you can't read yet stays in the mist.
+> The outline waved. It was still only an outline, so I tried the next character on her list.
+!你 | Write 你, "you", and give her a face.
+> And there she was. Eight years old, two short plaits, ink on her nose.
+wo: 你好 ！ | Hello!
+> She shrieked and ran off to fetch people. They all came in at once, a whole family of grey shapes, all talking.
+~xing: 她 是 我 妈妈 ， 他 是 我 爸爸 ！ | She's my mom, and he's my dad!
+ma: 他 是 …… ？ | And he is…?
+> The girl thought about it. Only one word had ever come out of my mouth that sounded like a name.
+xing: 他 是 “ 我 ” ！ | He's Wǒ!
+wo: 不 不 不 ！ 我 不 是 “ 我 ” ！ | No, no, no! I'm not Wǒ!
+ba: 你 不 是 你 吗 ？ | Aren't you you?
+wo: 我 是 我 ！ | I'm me!
+xing: 是 ！ 他 是 “ 我 ” ！ | Yes! He's Wǒ!
+> I knew ten characters, and I had just lost an argument with them.
+ma: “ 我 ” ， 你好 ！ | Hello, Wǒ!
+wo: …… 你们 好 。 | …Hello, everyone.
+> At the back stood the old woman from the road.
+wo: 您 好 。 | Hello, ma'am.
+nai: 你 好 吗 ？ | Are you all right?
+wo: 不 好 。 | No.
+~nai: 好 。 明天 再 学 十 个 字 。 | Good. Tomorrow you'll learn ten more.
+> She had said one word I knew: 好, good. I had no idea what was good about it.
+
+## 2 | Four is four | steps dawn | 一二三四五六七八九十
+> There were stairs down to the street. I found them with my face.
+> They were there and not there, like everything else. The girl hopped down them, counting.
+xing: 一 ！ 二 ！ 三 ！ | One! Two! Three!
+> Every number she said turned into a stone step under her foot.
+!一 | Write 一. Go on. It's one line.
+> One line, one step. I was basically fluent.
+wo: 一 、 二 、 三 、 四 、 五 、 六 …… | One, two, three, four, five, six…
+wo: 七 、 八 、 九 …… 四 ！ | Seven, eight, nine… four!
+> The last step took me at my word and moved itself up to number four. I did the rest of the stairs on my back.
+xing: 不 是 四 ！ 是 十 ！ | Not four! Ten!
+wo: 四 ？ | Four?
+xing: 十 ！ | Ten!
+> Sì. Shí. To me it was the same word in two moods.
+> The girl crossed her arms. Nobody uses her stairs without the password.
+xing: 四 是 四 ， 十 是 十 。 | Four is four, ten is ten.
+xing: 十四 是 十四 ， 四十 是 四十 。 | Fourteen is fourteen, forty is forty.
+> Every child who speaks Chinese knows this one. They keep it ready for people like me.
+wo: 四 是 十 …… 十 是 四 …… | Four is ten… ten is four…
+> I fell down the stairs three more times.
+!十 | Write 十, and get it right this time.
+wo: 四 是 四 ， 十 是 十 ！ 十四 是 十四 ， 四十 是 四十 ！ | Four is four, ten is ten! Fourteen is fourteen, forty is forty!
+> Ten stone steps, and all of them stayed where they were. I stood in the street on my own two feet.
+xing: 好 ！ 二十 ！ | Good! Twenty!
+> She wrote it on the wall by the stairs: 二十. She was counting my characters.
+~nai: 还有 二百 二十六 个 。 | Two hundred and twenty-six to go.
+> The old woman said something from the doorway with several numbers in it. I decided not to add them up.
+> Then a cup fell over behind us, all by itself.
+~mao: 他 不 会 说 “ 十 ” 。 我 会 。 | He can't say "ten". I can.
+
+## 3 | The other bowl | table dawn | 妈爸哥妹姐弟家爱女儿
+> At breakfast the shapes were still shapes. Then I wrote the next one on the list.
+!妈 | Write 妈, "mom".
+> A woman appeared with a ladle in her hand, halfway through a sentence.
+~ma: 你 怎么 不 吃 饭 ？ | Why aren't you eating?
+wo: 妈妈 ！ | Mom!
+> I was only reading out the character. That isn't how she took it.
+> She put down the ladle and picked up my face.
+~ma: 你 也 是 我 儿子 ！ | You're my son too!
+> I understood about half of that. It was the better half.
+ba: 我 是 爸爸 。 她 是 妈妈 。 | I'm Dad. She's Mom.
+ma: 她 是 我 女儿 。 | She's my daughter.
+xing: 我 是 妹妹 ！ | I'm the little sister!
+ge: 我 是 哥哥 。 | I'm the big brother.
+xing: 不 ！ 他 是 哥哥 ！ | No! He's my big brother!
+ge: 他 不 是 ！ | He is not!
+ba: 你 是 哥哥 。 他 是 二哥 。 | You're big brother. He's big brother number two.
+> Big brother laughed until he had to leave the table. It took me weeks to find out why. 二 is "two". It is also "not very bright".
+~mao: 二哥 。 我 喜欢 这个 名字 。 | Number Two. I like that name.
+ma: 你 家 …… ？ | And your family…?
+wo: 我 爸爸 ， 我 妈妈 ， 我 姐姐 ， 我 弟弟 …… | My dad, my mom, my big sister, my little brother…
+> I stopped there. I told myself I had run out of characters.
+wo: 我 爱 我 家 。 | I love my family.
+> Nobody laughed. Somebody pushed a bowl of warm grey something towards me.
+> There was one more bowl, at the end of the table. Nobody sat there. Nobody looked at it, either, and they were careful about it.
+~nai: 那 是 爷爷 的 。 | That is Grandpa's.
+> I caught one word: 是. It can mean "is". It can also mean "was". Nobody told me which.
+
+## 4 | My boyfriend, the teacher | street day | 人师学男子孩老朋友生
+> The girl took me to school. A piece of chalk was hanging in the air at the front of the room, so I guessed that was the teacher.
+> The next character had two strokes.
+!人 | Write 人, "person".
+> Two strokes. That's all a person is. Outside the window the street filled up with people, all pretending they had been there the whole time.
+shi: 你好 。 你 是 学生 吗 ？ | Hello. Are you a student?
+> I looked round the class. The other students came up to my belt.
+wo: 是 。 我 是 学生 。 | Yes. I'm a student.
+nan: 他 不 是 孩子 ！ 他 是 老人 ！ | He's not a kid! He's an old man!
+wo: 我 不 是 老人 ！ | I am not an old man!
+xing: 他 是 老 学生 ！ | He's an old student!
+shi: 他 是 好人 吗 ？ | Is he a good person?
+xing: 是 ！ 他 是 我 二哥 。 | Yes! He's my big brother number two.
+> The teacher was a thin man with chalk on both elbows. I wanted to say something warm to him. I even had the words for it. 男, man. 朋友, friend.
+wo: 老师 ， 您 是 我 男朋友 ！ | Teacher, you're my boyfriend!
+> The chalk hit the floor.
+~shi: 我 …… 有 爱人 。 | I… have a wife.
+xing: 不 是 男朋友 ！ 是 朋友 ！ | Not boyfriend! Friend!
+wo: 朋友 ！ 朋友 ！ | Friend! Friend!
+> By lunchtime the whole street knew.
+~mao: 我 听见 了 。 都 听见 了 。 | I heard that. We all heard that.
+shi: 好 。 我 是 老师 ， 你 是 学生 ， 我们 是 朋友 。 | All right. I'm the teacher, you're the student, and we're friends.
+> Then he picked up his pen and opened a very old book, and I knew what was coming. Everybody in the world holds a pen like that when they want your name.
+~shi: 你 叫 什么 名字 ？ | What's your name?
+
+## 5 | He calls me | street mist | 国字中名文语汉叫什么
+shi: 你 叫 什么 名字 ？ | What's your name?
+wo: 我 叫 …… | My name is…
+> I wrote my real name, the one my mother shouts from the gate. The letters went up in smoke, one after the other. No characters, no name.
+xing: 他 叫 “ 我 ” ！ | He's called Wǒ!
+> She was very proud of having named me.
+shi: “ 我 ” ？ “ 我 ” 是 什么 名字 ？ | Wǒ? What sort of name is Wǒ?
+nan: 他 叫 什么 ？ | What's he called?
+shi: 他 叫 “ 我 ” 。 | He's called Wǒ.
+nan: 他 叫 您 ？ 他 叫 您 什么 ？ | He calls you? What does he call you?
+shi: 不 ！ 他 叫 “ 我 ” ！ | No! He's called Wǒ!
+nan: 是 ， 他 叫 您 。 叫 您 什么 ？ | Yes, he calls you. Calls you what?
+> In Chinese, "he's called Wǒ" and "he calls me" are the same three words. The teacher tried to put his head down on his desk. There was no desk yet. He went all the way.
+shi: …… 你 是 中国 人 吗 ？ | …Are you Chinese?
+wo: 不 是 。 我 是 斯里兰卡 人 。 | No. I'm Sri Lankan.
+> Nobody had heard of it. I was about to explain cricket, but I was out of characters.
+wo: 您 是 中国 人 吗 ？ | Are you Chinese?
+shi: 不 是 。 中国 是 中国 ， 汉字国 是 汉字国 。 | No. China is China. This is Hanzi Country.
+wo: 汉字国 ？ | Hanzi Country? The land of characters?
+!国 | Write 国, "country", and see where you are.
+> The mist rolled back. Roofs. A whole town of them, dark and wet, going down to a river I couldn't see the end of.
+shi: 我 是 语文 老师 。 你 学 汉语 ， 学 汉字 。 | I teach language. You'll learn Chinese, and you'll learn characters.
+wo: 好 ！ | All right!
+~mao: 我 也 没有 名字 。 没有 人 问 。 | I don't have a name either. Nobody asked.
+> He wrote one line in the old book and stamped it. Name: 我.
+> It seemed like a small thing at the time.
+
+## 6 | Mr. None | street mist | 谁有没这那哪个的也都
+> Today's list was dangerous, and nobody warned me. I practised the first one on the kitchen wall.
+!没 | Write 没.
+> 没 means "not there". The wall went.
+ma: 谁 ？ 是 谁 ？ | Who? Who did this?
+wo: …… 我 。 | …Me.
+!有 | Write 有. Quickly.
+> 有 means "there is". The wall came back, slightly to the left.
+> The other words were for pointing. This, that, which, who. For five days I had been living with things I couldn't ask about. Now I asked about all of them.
+wo: 这 是 什么 ？ 那 是 什么 ？ 这个 是 谁 的 ？ | What's this? What's that? Whose is this one?
+nan: 这 是 我 的 ！ | That's mine!
+> The teacher was walking past with his old book under his arm. He stopped and looked something up.
+shi: 是 ， 是 “ 我 ” 的 。 | Quite right. It's Wǒ's.
+> He took the thing from the boy and gave it to me.
+nan: 不 ！ 是 我 的 ！ 我 的 ！ | No! It's mine! Mine!
+shi: 是 ， 都 是 “ 我 ” 的 。 | Yes. They're all Wǒ's.
+> By noon I owned a grey ball, two left shoes and somebody's homework. I spent the afternoon giving them back.
+~mao: 那个 是 我 的 。 真 的 是 我 的 。 | That one was mine. Actually mine.
+> Then the street went quiet. A man in a long coat was walking down the middle of it, and people stepped back into the mist to let him pass.
+wo: 他 是 谁 ？ | Who's he?
+xing: 他 叫 “ 没有 ” 。 | He's called Méiyǒu. None.
+wo: 他 没有 名字 ？ | He has no name?
+xing: 有 ！ 他 叫 “ 没有 ” ！ | He has! He's called None!
+ge: “ 没有 ” 什么 都 有 。 | None has everything.
+wo: 我们 有 什么 ？ | What do we have?
+ge: 我们 什么 都 没有 。 | We have none.
+wo: 我 也 没有 。 | Me neither.
+> That evening Mom asked me something, to change the subject.
+ma: 你 是 哪 国 人 ？ | Which country are you from?
+wo: 斯里兰卡 。 | Sri Lanka.
+ma: 那 是 哪儿 ？ | Where is that?
+wo: 那 是 我 的 家 。 | That's my home.
+> The old woman looked at me across the table. And I remembered what she had said on the road. The end of it had come out of the mist.
+@5
+> 这儿也是你的家. This is your home too.
+
+## 7 | Star | sky dusk | 日月星明天今昨年期号
+> I asked the teacher how long the mist had been there. It was a simple question. I just couldn't find anybody who could answer it.
+wo: 今天 是 什么 日子 ？ | What day is it today?
+shi: 今天 是 今天 。 | Today is today.
+wo: 昨天 …… ？ | And yesterday…?
+shi: 昨天 也 是 今天 。 | Yesterday was today too.
+wo: 今年 是 哪 年 ？ | What year is it?
+shi: 今年 是 今年 。 | It's this year.
+wo: 明天 ？ | And tomorrow?
+shi: 没有 明天 。 | There is no tomorrow.
+> He didn't say it sadly. He said it the way you say there's no bus.
+> I looked at the next character. It had a sun on the left and a moon on the right.
+!明 | Write 明: a sun, then a moon.
+> The sun came up. The moon got out of its way. High above the roofs, something very large and rusty began to turn.
+shi: 明天 …… 有 明天 ！ | Tomorrow… there's a tomorrow!
+shi: 今天 是 一月 一号 ， 星期一 ！ | Today is the first of January, a Monday!
+hai: 不 ！ 星期日 ！ 星期日 ！ | No! Sunday! Sunday!
+> They voted. It was Sunday.
+> On the way home I realised I had lived in the girl's house for a week, and I had never asked her the first question anybody asked me.
+wo: 你 叫 什么 名字 ？ | What's your name?
+xing: 我 叫 星星 。 | My name is Xīngxing.
+> Star. She said it like a word she had only ever heard about.
+xing: 二哥 ， 星星 是 什么 ？ | Big brother, what is a star?
+> It was getting dark. The sky over the town was as blank as paper.
+!星 | Write 星 for her.
+> I wrote it as high as I could reach. One came out over the school. Then one over the river. Then all the rest, as if somebody had dropped them.
+xing: 那 …… 那 是 我 的 名字 ！ | That… that's my name!
+> 我的. Down the street I saw the teacher reach for his book. I shook my head at him. That one was hers.
+~mao: 太 亮 了 。 | Too bright.
+@4
+> 天天学十个汉字. Learn ten characters every day. So that was what she had told me. I had been doing it for a week.
+nai: 七 天 ， 七十 个 字 。 | Seven days. Seventy characters.
+
+## 8 | The hour that wasn't there | clock day | 上午下早晚点分半现在
+> With days came hours. The town clock had a face again, but no hands.
+!点 | Write 点, "o'clock", and give the clock its hands.
+shi: 现在 是 早上 八 点 十 分 。 | It is now ten past eight in the morning.
+> It turned out that the teacher had been saving up a timetable for years.
+shi: 早上 学 汉字 。 上午 学 汉语 。 中午 学 语文 。 | In the morning, characters. Before noon, Chinese. At noon, language.
+shi: 下午 学 中文 。 晚上 …… | In the afternoon, Chinese again. In the evening…
+hai: 晚上 ？ | In the evening?
+shi: 晚上 也 学 ！ | In the evening, more of it!
+xing: 半天 ！ 今天 学 半天 ！ | Half a day! Only half a day today!
+> They voted again. The teacher is going to have to do something about the voting.
+~mao: 你们 学 半天 ， 我 学 零 天 。 | You study half a day. I study zero days.
+> So we played hide-and-seek in the mist. It's a very good place for it.
+xing: 二哥 ， 你 在 哪儿 ？ | Big brother, where are you?
+wo: 我 在 这儿 ！ | I'm here!
+> Then I heard it. Far off, behind the school. An engine, the small angry kind, like a sewing machine with a cold.
+> I know that sound. I grew up with that sound.
+> I looked up at the clock. It didn't say one, 一点. It didn't say three, 三点. It was the one in between, and I've known how to write two since my second day.
+> But it didn't say 二. Where the two should have been, there was a smudge.
+~nai: 两 点 。 他 来 了 。 | Two o'clock. He's here.
+wo: 什么 ？ | What?
+> By the time I reached the street the sound was gone. So was she.
+wo: 她 在 哪儿 ？ | Where is she?
+ma: 她 天天 下午 都 不 在 家 。 | She's out every afternoon.
+
+## 9 | Lunch | table day | 饭菜茶面包米水牛吃喝
+> I should explain about the food. There had been plenty of it all week. It was just grey.
+> You don't starve here. You only stay exactly as hungry as you were when you came, and I had come without lunch.
+!饭 | Write 饭, "a meal". Please.
+> Rice. White, hot, with steam coming off it. I may have cried a little.
+ma: 你 吃 什么 ？ | What will you have?
+wo: 米饭 ！ 菜 ！ 面包 ！ 包子 ！ | Rice! Vegetables! Bread! Buns!
+wo: 我 什么 都 吃 ！ | I'll eat anything!
+ge: 那 是 我 的 饭 ！ | That's my rice!
+ba: 是 ， 是 “ 我 ” 的 饭 。 | Yes, it's Wǒ's rice.
+> Dad handed me big brother's bowl. I ate it. I'm not proud of that.
+> A large face looked in through the window, chewing.
+wo: 那 是 什么 ？ | What's that?
+xing: 那 是 水牛 。 牛 不 吃 饭 ， 牛 吃 菜 。 | That's the buffalo. He doesn't eat rice. He eats greens.
+wo: 我 家 也 有 水牛 ！ | We have buffalo at home, too!
+> A bun left the table by itself and never landed.
+~mao: 这个 包子 现在 是 我 的 了 。 | This bun is mine now.
+ma: 你 喝 什么 ？ 喝 水 吗 ？ | What will you drink? Water?
+> But the old woman had already put a cup in front of me.
+!茶 | Write 茶, "tea".
+> I smelled it before I saw it. I know tea. I come from an island that is mostly tea, with some cricket round the edges.
+> This wasn't Chinese tea.
+wo: 这 …… 这 是 斯里兰卡 的 茶 ！ | This… this is Sri Lankan tea!
+ba: 斯里兰卡 也 有 茶 ？ | They have tea in Sri Lanka?
+> I turned the tin over. There was a lion on the lid. Every corner shop in Colombo sells that tin.
+wo: 这 是 谁 的 茶 ？ | Whose tea is this?
+~nai: 不 知道 。 天天 都 有 。 | I don't know. It's there every day.
+> I caught the end. 天天都有. It's there every day.
+> Every day, somebody was bringing tea from my country to this one. And I only knew of one road between them.
+
+## 10 | Want | table dusk | 鸡蛋苹果杯奶要想喜欢
+> Here is something odd about this town. In ten days, nobody had asked for anything. They took what they were given and said nothing. I thought they were being polite.
+!要 | Write 要, "to want".
+> It went through the house like a draught.
+xing: 我 要 苹果 ！ | I want an apple!
+ge: 我 要 鸡蛋 ！ 我 要 十 个 鸡蛋 ！ | I want eggs! I want ten eggs!
+ba: 我 要 一 杯 茶 …… 一 杯 牛奶 …… 我 都 要 ！ | I want a cup of tea… a glass of milk… I want both!
+~mao: 我 也 要 牛奶 ！ 没有 人 听见 吗 ？ | I want milk, too! Can nobody hear me?
+> Mom took off her apron, folded it and sat down. I don't think anyone had ever seen her do that.
+ma: 今天 下午 ， 没有 妈妈 。 | This afternoon there is no Mom.
+> The whole street was shouting out of its windows. Years of it, all at once.
+> Only the old woman was quiet. The next character on my list was half of a word I had been missing for ten days.
+!奶 | Write 奶.
+wo: 奶奶 。 | Grandma.
+> She put her hand flat on the table, as if it had moved.
+wo: 奶奶 ， 您 想 要 什么 ？ | Grandma, what do you want?
+nai: 我 …… 想 他 。 | I… miss him.
+> 想. To want, to think, to miss. One character for all three, and she had used every bit of it.
+wo: 他 是 谁 ？ | Who is he?
+nai: 我 没有 那个 字 。 | I don't have that character.
+> She looked at the bowl at the end of the table. Nobody else did.
+xing: 二哥 ， 你 喜欢 我们 家 吗 ？ | Big brother, do you like our house?
+wo: 喜欢 。 | I do.
+wo: 我 也 想 家 。 | I miss home, too.
+> You can do both at once. Nobody tells you that.
+> In the morning, everything we wanted had a price tag on it.
+
+## 11 | None has money | street day | 买卖钱块元贵少多便宜
+> The apple had been free yesterday. Today it sat on a stall, and the man in the long coat sat behind it.
+= 一 个 苹果 ， 九十九 元 。 | One apple, 99 yuan.
+wo: 这个 苹果 多少 钱 ？ | How much is this apple?
+mei: 九十九 块 。 | Ninety-nine yuan.
+wo: 贵 ！ 便宜 一点儿 ！ | Too much! Make it cheaper!
+> I should say that I'm from Colombo. I learned to bargain in Pettah market, from my mother. He had no idea what was coming.
+mei: 九十八 。 | Ninety-eight.
+wo: 九 块 。 | Nine.
+mei: 九十七 ！ | Ninety-seven!
+wo: 八 块 。 | Eight.
+mei: 九十 ！ | Ninety!
+wo: 七 块 。 | Seven.
+mei: 你 …… 你 …… 八 块 ！ | You… you… eight!
+wo: 六 块 。 | Six.
+mei: 好 ！ 好 ！ 六 块 ！ | Fine! Fine! Six!
+~mao: 六 块 ？ 太 贵 了 。 | Six? Still too much.
+> Then I remembered a detail.
+wo: 我 没有 钱 。 | I have no money.
+mei: 是 。 “ 没有 ” 有 钱 ， 你 没有 钱 。 | Right. None has money. You have none.
+> He didn't smile. I don't think he knew it was a joke.
+mei: 你 有 字 。 一 个 字 ， 九十九 块 。 | But you have characters. Ninety-nine yuan each.
+wo: 您 买 字 ？ | You buy characters?
+mei: 我 什么 都 买 。 他们 都 卖 。 | I buy everything. They all sell.
+> I looked round. Nobody in the street would look back.
+~shi: 我 卖 了 “ 书 ” 。 | I sold "book".
+~ge: 我 卖 了 “ 玩 ” 。 | I sold "play".
+~ma: 我 卖 了 “ 唱 ” 。 | I sold "sing".
+> They said it one after the other, very quietly. I caught 我, and I caught 卖, sell. What they'd sold was only a smudge.
+> So that was the mist. It wasn't weather. It was everything they had ever sold.
+wo: 我 的 字 不 卖 。 | My characters are not for sale.
+mei: …… 多少 钱 ？ | …How much?
+wo: 不 卖 ！ | Not for sale!
+!便 | Write 便, the first half of 便宜, "cheap", on his sign.
+> Every price tag in the street fell off at once. It didn't solve anything, but it was a very good noise.
+
+## 12 | Things | shelf store | 衣服东西件条百商超市
+> I need to talk about my clothes. There weren't any.
+> I hadn't noticed, because I couldn't see them, and nobody had said a word. On my twelfth day I learned 衣服, clothes, and understood why the neighbours always looked me so carefully in the eye.
+!衣 | Write 衣. Now, please.
+> One blue cricket shirt, one pair of shorts. I would like to thank the whole town for its manners.
+xing: 二哥 ， 你 有 衣服 ！ | Big brother, you've got clothes!
+~mao: 十二 天 。 我 都 看见 了 。 | Twelve days. I saw everything.
+wo: “ 没有 ” 是 什么 人 ？ | What does None do?
+ge: 商人 。 他 什么 都 买 ， 什么 都 卖 。 | He's a merchant. He buys everything and sells everything.
+> We went to see where he kept it. It was the biggest building in town and it had no windows.
+xing: 这 是 “ 没有 ” 的 超市 。 | This is None's supermarket.
+> The shelves went up into the dark. Everything on them was grey, and everything had the same label.
+wo: 这 是 什么 ？ | What's this?
+nv: 东西 。 | A thing.
+wo: 那 是 什么 ？ | And that?
+nv: 也 是 东西 。 | Also a thing.
+wo: 这 是 面条儿 吗 ？ | Are these noodles?
+nv: 不 是 ， 是 东西 。 | No. They're a thing.
+> You buy the character, and what's left is only a thing. East, west, 东西. It's what you call something when you've stopped caring what it is.
+wo: 那 件 东西 多少 钱 ？ | How much is that thing?
+nv: 一百 块 。 | A hundred yuan.
+> Behind the last shelf stood rows and rows of glass jars. In every jar there was one character, moving slowly, like a fish.
+xing: 那 是 妈妈 的 ！ | That one's Mom's!
+> On the top shelf, all by itself, stood a small jar with a very old label. I couldn't read it. It looked like the same smudge, twice.
+mei: 你们 要 买 东西 吗 ？ | Are you buying something?
+> He was standing right behind us.
+~mei: 这些 都 是 我 的 。 | All of these are mine.
+> The clerk had a copy of the town register on her counter. She looked at it. She looked at me. She looked at him. Then she went back to her list, as if something didn't add up.
+
+## 13 | Somebody's room | room dusk | 床桌椅房间里外边前后
+> For twelve days I had been walking into things I couldn't see. Today I was introduced to them.
+wo: 桌子 ！ 椅子 ！ | Table! Chair!
+> I apologised to the table. We had a history.
+ma: 这 是 你 的 房间 。 | This is your room.
+wo: 我 的 房间 ？ | My room?
+xing: “ 我 ” 的 房间 ！ | Wǒ's room!
+> For once it came to the same thing.
+xing: 里边 有 桌子 ， 有 椅子 ， 有 …… | There's a table in it, and a chair, and…
+!床 | Write 床, "bed".
+> A bed. I lay down on it. You can't sleep here until you have the word for it, and I didn't, but I lay down.
+~mao: 你 睡 的 是 我 的 床 。 | That's my bed you're on.
+> The blanket had been folded by somebody who folded things properly. There was a cap on the hook behind the door. It was somebody's room.
+wo: 这个 房间 …… 是 谁 的 ？ | Whose room… is this?
+~ma: 是 爷爷 的 。 | It's Grandpa's.
+> She said it to the window. The same smudge, twice.
+wo: 外边 有 什么 ？ | What's out there?
+ge: 前边 有 人家 。 后边 什么 都 没有 。 | There are houses in front. Behind us there's nothing at all.
+> He meant the mist. I looked at it for a while.
+wo: 我 也 是 外边 的 人 。 | I'm from out there, too.
+nai: 你 不 是 外人 。 | You are not an outsider.
+> She had said that before. She had said it on the road.
+@5
+> That one was clear now, all of it. One line out of five.
+> I put my shoes under the bed, and my hand touched something. It was a toy, carved out of wood, with the paint worn off by small hands. It had three wheels.
+
+## 14 | The taxi nobody drives | road day | 车飞火机租来去到回出
+> I took the toy to breakfast.
+wo: 这 是 车 ！ | This is a car!
+xing: 什么 车 ？ 火车 ？ | What kind? A train?
+wo: 不 是 火车 。 | Not a train.
+xing: 飞机 ？ | A plane?
+wo: 出租车 ！ | A taxi!
+> It has three wheels, I explained, with my hands, and no doors, and it goes like this. Everyone went very quiet. They had stopped looking at the toy. They were looking at Grandma.
+nai: 那个 车 天天 来 。 | That car comes every day.
+wo: 天天 ？ ！ | Every day?!
+> And there it was outside, the angry sewing machine. I ran.
+!车 | Write 车 before it's gone.
+> Red. Three wheels, one mirror, a horn held on with tape. It was the most beautiful thing I had ever seen, and it was already leaving.
+wo: 我 要 回家 ！ 我 要 回家 ！ | I want to go home! I want to go home!
+> It didn't stop. But I saw the front seat as it turned the corner.
+wo: 车 里 没有 人 ！ | There's no one in the car!
+ge: “ 没有 ” ？ | None?
+wo: 不 是 “ 没有 ” ！ 是 没有 人 ！ | Not None! No one!
+ge: “ 没有 ” 的 人 ？ | None's man?
+> I've had easier conversations with the buffalo.
+wo: 那个 车 到 哪儿 去 ？ | Where does that car go?
+~nai: 我 不 知道 。 | I don't know.
+xing: 二哥 ， 你 要 回去 吗 ？ | Big brother, are you going back?
+> She was holding the toy in both hands.
+~mao: 坐 车 ？ 我 不 喜欢 坐 车 。 | By car? I don't like cars.
+@1
+> 你想回家. You want to go home. It was the first thing she ever said to me, and I had nodded and smiled as if she'd told me the time.
+> Which, it turned out, she also had.
+
+## 15 | Listen | street dusk | 听看说读写话做打开关
+> Look, listen, speak, read, write. The teacher had been waiting two weeks for this list.
+shi: 你 看 。 你 听 。 你 说 。 你 读 。 你 写 ！ | Look. Listen. Speak. Read. Write!
+!听 | Write 听, "to listen".
+> It was like water running out of my ears. The kettle. The crows. Two streets away, a couple having an argument about eggs.
+ma: 谁 打开 的 ？ 关上 ！ 关上 ！ | Who opened this? Shut it! Shut it!
+> It turned out Mom had been saying that about the window for two weeks.
+xing: 二哥 ， 你 在 做 什么 ？ | Big brother, what are you doing?
+wo: 我 在 听 你们 说话 ！ | I'm listening to you all talk!
+~mao: 他 会 听 了 。 他 还 听不见 我 。 | He can hear now. He still can't hear me.
+> Then I ran to find Grandma.
+wo: 奶奶 ， 您 说 ， 我 听 。 | Grandma, you talk. I'll listen.
+> She put down her cup. She had been waiting for this, too.
+@2
+wo: 那个 车 ， 天天 下午 …… 什么 ？ | That car, every afternoon… what?
+~nai: 两 点钟 。 | Two o'clock.
+> Nothing. It sounded like rain on a roof.
+wo: 您 说 什么 ？ | What did you say?
+~nai: 两 ！ 点 ！ 钟 ！ | Two! O'! Clock!
+> She said it louder. The rain got louder.
+> There was exactly one word in the whole message that I needed, and it was the one I couldn't hear.
+wo: 谁 开 车 ？ | Who drives it?
+nai: 没有 人 开 车 。 | Nobody drives it.
+> 没有人. Nobody. Or: None's man. I looked across the street, at the big building with no windows.
+
+## 16 | Books | shelf day | 书本课题问知道班校习
+> The school had chairs now, and desks, and a clock. It had never had any books. I'd thought that was a teaching method.
+!书 | Write 书, "book".
+> They came down like a ceiling. Red ones, blue ones, a fat one that hit the boy in the front row.
+shi: 书 …… 我 的 书 ！ | Books… my books!
+> Then he looked at the old register in his hand. He is a very honest man. It's his main problem.
+shi: …… “ 我 ” 的 书 。 | …Wǒ's books.
+> And he held out the first one to me, in both hands.
+wo: 老师 ， 这 是 您 的 书 。 | Teacher, these are your books.
+> Years ago there had been no money to keep the school open. So he had sold one character to save it, and it was the one a school can't do without.
+nan: 我们 班 有 书 ！ 学校 有 书 ！ | Our class has books! The school has books!
+~mao: 这 本 书 不 好吃 。 | This book doesn't taste good.
+shi: 上课 ！ 你们 有 问题 吗 ？ | Class begins! Any questions?
+> I had been collecting questions for sixteen days.
+wo: 老师 ， 您 知道 那个 车 吗 ？ | Teacher, do you know that car?
+shi: 知道 。 | I do.
+wo: 您 知道 谁 开 车 吗 ？ | Do you know who drives it?
+shi: 不 知道 。 | I don't know.
+> 不知道. I don't know. What a wonderful phrase. For two weeks I hadn't been able to say it, and people had started to believe I knew things.
+@2
+> 学校外边. Outside the school. I looked out of the window, at the road outside the school.
+> I knew where. I just didn't know when. So I took a chair outside and sat down on it.
+xing: 二哥 ， 你 在 做 什么 ？ | Big brother, what are you doing?
+wo: 学习 。 | Studying.
+
+## 17 | Very | hill day | 大高小新兴很真太非常
+> I sat outside the school all morning. Nothing came except the man in the long coat.
+mei: 你 在 看 什么 ？ | What are you looking at?
+wo: 我 …… 在 看 书 。 | I'm… reading a book.
+> I didn't have a book.
+mei: 你 是 新 来 的 。 来 。 | You're new here. Come.
+> I still don't know why I went. Something was different on the road up the hill, and it took me a while to see what.
+!大 | Write 大, "big".
+> Until that day the whole town had been one size: medium. Now the school was small and the hill was large, and the house on top of it was enormous.
+mei: 我 的 家 非常 大 。 | My house is extremely big.
+wo: 真 大 ！ 里边 有 谁 ？ | It really is! Who's inside?
+mei: 没有 人 。 | No one.
+> I waited for the joke. There wasn't one.
+mei: 我 有 很 多 东西 。 | I have a great many things.
+wo: 你 高兴 吗 ？ | Are you happy?
+> He thought about it properly. I'll give him that.
+mei: 不 高兴 。 | No.
+mei: 我 也 是 外边 来 的 人 。 | I came from outside, too.
+wo: 你 也 是 ？ ！ | You too?!
+> Far below us, small as a toy, something red drove up to the school, waited, and drove away again.
+wo: 车 ！ 我 的 车 ！ | The car! My car!
+> I had left my chair for twenty minutes.
+> At home they had all discovered 很, "very". Nothing had been very anything for years.
+xing: 很 好 ！ 真 好 ！ 太 好 ！ 非常 好 ！ | Very good! Really good! Too good! Extremely good!
+ma: 小 星星 ， 吃 饭 。 | Little Star, eat.
+~mao: 我 很 大 。 他们 都 不 知道 。 | I am very big. None of them know.
+
+## 18 | Four rings | sky snow | 雨雪电冷热气白影视脑
+> The weather list. I should have done them one at a time.
+wo: 冷 ！ 热 ！ 冷 ！ | Cold! Hot! Cold!
+ge: 外边 下 雨 ， 也 下 雪 ！ | It's raining out there, and it's snowing!
+!雪 | Write 雪, "snow", slowly this time.
+> I'm from Sri Lanka. I had only seen snow on television. Television doesn't tell you that it's quiet.
+wo: 斯里兰卡 没有 雪 。 | There's no snow in Sri Lanka.
+xing: 真 白 ！ | It's so white!
+> 白 is also the teacher's surname, so now he had a whole name. He stepped outside to enjoy it, in his white coat, and we lost him.
+xing: 白/Bái 老师 ！ 您 在 哪儿 ？ | Teacher Bái! Where are you?
+shi: 我 在 这儿 ！ | I'm here!
+nan: 哪儿 ？ | Where?
+~mao: 太 冷 了 。 这个 雪 是 谁 写 的 ？ | It's freezing. Who wrote this snow?
+ma: 今天 天气 不 好 ， 在 家 吃 饭 。 | The weather's bad today. We'll eat at home.
+> 电 was on the list, too. Electricity. The lights came on all down the street, and in the kitchen something I had taken for a shelf began to hum.
+ba: 电视 ！ 电脑 ！ | The TV! The computer!
+ge: 看 电影 ！ | Let's watch a film!
+> I wasn't listening. I was looking at the thing on the wall next to them.
+wo: 电话 。 | A telephone.
+> I know one number by heart. I've known it since I was six.
+> It rang four times.
+> "Hello?" said my mother. "Hello? Who is this?"
+> Chinese has a separate word for hello on the telephone. I didn't have it yet. I opened my mouth and nothing came out but mist.
+> "Hello?" she said. Then she said my name, the real one, like a question. Then the line went dead.
+> It was still snowing. It was very beautiful. I stood there holding the telephone for a long time.
+
+## 19 | Sleep | room night | 病睡医院手觉起休息忙
+> Not every character on the list is a present. Nobody tells you that, either.
+> I wrote them all out at breakfast without looking. 病 was one of them.
+> Star put down her spoon.
+xing: 二哥 ， 我 …… 很 热 。 | Big brother, I'm… very hot.
+> 病: illness. There hadn't been any in this town for years. Somebody had sold it, and I had just brought it back.
+ma: 她 的 手 很 热 ！ 去 医院 ！ | Her hands are burning! To the hospital!
+> At least the same list had a hospital on it.
+!医 | Write 医, "medicine". Hurry.
+yi: 我 很 忙 ！ 非常 忙 ！ | I'm busy! I'm extremely busy!
+> He hadn't had a patient for years. He was thrilled.
+yi: 不 是 大 病 。 喝 水 ， 休息 ， 睡觉 。 | It isn't serious. Water, rest, sleep.
+> He blew the dust off a thin old folder.
+~yi: 她 小时候 也 来 这个 医院 。 是 爷爷 和 她 来 的 。 | She came to this hospital when she was little, too. It was Grandpa who brought her.
+> I got "she", "small" and "this hospital". And that same smudge, twice.
+wo: 睡觉 …… ？ | Sleep…?
+> The whole waiting room was staring at the doctor, as if he had named a country.
+ba: 睡觉 …… 是 我 卖 的 。 | Sleep… I'm the one who sold it.
+> Dad looked at his hands. That explained his face.
+!睡 | Write 睡, "to sleep".
+> It went over the town like a blanket. The doctor went first, standing up. Then the waiting room. Then the street, and the buffalo.
+~mao: 都 睡 了 。 我 可以 吃 他们 的 饭 了 。 | All asleep. Now I can eat their dinner.
+> Star's hand was getting cooler. I sat down next to her to wait for the morning.
+wo: 你 睡 ， 我 不 睡 。 | You sleep. I won't.
+> I was asleep before I got to the end of the sentence.
+> That night I dreamed in Chinese for the first time. It was a very simple dream. I only had a hundred and ninety characters.
+shi: 早上 六 点 ！ 起床 ！ | Six in the morning! Everybody up!
+
+## 20 | The new job | tower day | 公司工作事同先士客住
+> None sent me a letter. It was short.
+= 来 我 公司 工作 。 | Come and work at my company.
+> I went. He had something of ours on his top shelf, and I couldn't think of another way to get near it.
+~mao: 他 去 上班 了 。 我 不 上班 。 | He's gone to work. I don't work.
+nv: 先生 ， 您 好 。 有 事 吗 ？ | Good morning, sir. Can I help you?
+wo: 我 来 工作 。 | I'm here to work.
+> It was an ordinary office. People carried grey papers from one grey desk to another. At ten there was a meeting about the other meetings.
+mei: 你 是 新 同事 。 你 住 哪儿 ？ | You're our new colleague. Where do you live?
+wo: 我 住 在 星星 家 。 | I live at Star's house.
+mei: 你 是 客人 ？ | You're a guest there?
+wo: 不 是 客人 。 | Not a guest.
+> He looked at me a little too long. Then he pushed a contract across the desk.
+mei: 你 先 看 。 | Read it first.
+= 公司 里 的 东西 ， 都 是 我 的 。 | Everything in the company is mine.
+> It's what every company contract says, more or less. He had written it himself. He was proud of it.
+mei: 在 这儿 写 名字 。 | Sign here.
+> So I signed. I only have the one name.
+!我 | Sign your name.
+> The clerk stamped it. She read it twice. The corner of her mouth moved.
+> At lunchtime I found the small jar on the top shelf.
+wo: 女士 ， 这 是 什么 字 ？ | Excuse me, what character is this?
+nv: 没有 人 知道 。 | Nobody knows.
+> Nobody, or None's man? In this town you have to ask everything twice.
+
+## 21 | Hello? | room dusk | 谢喂请见认识再对系能
+> Please. Thank you. Sorry. Goodbye. I had been in the country for three weeks without any of them. I can only imagine what I'd seemed like.
+!谢 | Write 谢, "to thank".
+wo: 谢谢 妈妈 。 谢谢 爸爸 。 | Thank you, Mom. Thank you, Dad.
+wo: 哥哥 ， 对不起 ， 那天 的 饭 是 你 的 。 | Brother, I'm sorry. The rice that day was yours.
+ge: …… 没关系 。 | …It doesn't matter.
+wo: 白/Bái 老师 ， 对不起 ， 您 不 是 我 男朋友 。 | Teacher Bái, I'm sorry. You are not my boyfriend.
+shi: 没关系 。 认识 你 很 高兴 。 | That's all right. It's a pleasure to know you.
+~mao: 他 没有 谢谢 我 。 | He didn't thank me.
+> There was one more on the list. I went to the telephone.
+> It rang four times.
+!喂 | Write 喂, the hello for telephones.
+wo: 喂 ？ | Hello?
+amma: 喂 ？ 请问 是 谁 ？ | Hello? Who is it, please?
+wo: 妈妈 ， 是 我 。 | Mom, it's me.
+amma: 你 在 哪儿 ？ ！ | Where are you?!
+> I don't know which language she said it in. It came out of the telephone as Chinese. Everything does here.
+wo: 我 在 …… 朋友 家 。 | I'm… at a friend's house.
+~amma: 你 吃 饭 了 吗 ？ | Have you eaten?
+> Twenty-one days. She could have asked me anything. She asked if I had eaten.
+> On my island that's how you say hello. Here, too, it turns out.
+wo: 吃 。 天天 吃 。 | I eat. I eat every day.
+wo: 妈妈 ， 我 很 想 你 。 | Mom, I miss you very much.
+amma: 你 能 回来 吗 ？ | Can you come back?
+wo: 能 。 | I can.
+> I hadn't known that until I said it.
+> When I put the telephone down, Star was standing in the doorway.
+xing: 你 要 说 “ 再见 ” 吗 ？ | Are you going to say "goodbye"?
+> 再见 was on the list. She reads the list every morning, before I do.
+xing: 我 不 说 “ 再见 ” 。 | I'm not saying "goodbye".
+> That night I went back to what Grandma had said on the road. Another piece had come clear.
+@3
+> "You can't understand me now. It doesn't matter." It would have helped to hear that at the time.
+
+## 22 | Finished | road clear | 了给会可以和还只得呢
+> I should mention that it was still raining.
+> It had been raining since the day I wrote 雨. The kettle had been about to boil since Tuesday. Dad had been leaving for work for a week. Star was still in bed. Nothing here ever finished.
+> I thought that was just how it was. Then I saw the smallest character on the list.
+!了 | Write 了. Two strokes. It means "done".
+> The rain stopped. The kettle boiled. A letter fell through the door, posted nine years ago. All over town, people reached the ends of their sentences.
+ba: 我 上班 了 ！ | I'm off to work!
+ma: 饭 好 了 ！ | Dinner's ready!
+xing: 二哥 ， 我 好 了 ！ | Big brother, I'm better!
+shi: 你 会 说 汉语 了 ！ | You can speak Chinese now!
+wo: 会 一点儿 。 | A little.
+ge: 他 说 得 还 可以 。 | He speaks it all right.
+> From him, that was a medal.
+> That afternoon at the office, None had heard about the rain. He wanted everything where he could see it.
+mei: 我 的 字 呢 ？ 都 给 我 ！ 现在 给 我 ！ | Where are my characters? Give them all to me! Give them to me now!
+nv: 好 的 ， 先生 。 | Certainly, sir.
+> The clerk picked up the first jar, walked past his desk and put it down on mine.
+mei: 不 是 给 他 ！ 给 我 ！ | Not to him! To me!
+nv: 是 ， 给 “ 我 ” 。 只有 一 个 “ 我 ” 。 | Yes. To Wǒ. There's only one Wǒ.
+> She had the town register in one hand and his contract in the other. I think she had been waiting years for something like this.
+~mao: 我 很 喜欢 她 。 | I like her a lot.
+> By evening I couldn't see over my desk.
+mei: 你 和 我 ， 明天 去 学校 。 问 老师 ！ | You and I are going to the school tomorrow. We'll ask the teacher!
+wo: 可以 。 | Fine by me.
+
+## 23 | Whose is it? | shelf day | 第几些岁零怎样时候吧
+> The whole town came. The teacher wore his good jacket and put the register on his desk. There was a desk now.
+> One jar stood on it. One jar doesn't prove much.
+!些 | Write 些, "some", and send for the rest.
+> Four thousand jars came in through the door. We had to open the windows.
+shi: 第一 个 问题 。 这些 东西 是 谁 的 ？ | First question. Whose things are these?
+mei: 这些 都 是 我 的 ！ | These are all mine!
+shi: 您 说 什么 ？ | I beg your pardon?
+mei: 都 是 我 的 ！ 我 的 ！ 我 的 ！ | They're all mine! Mine! Mine!
+> The teacher wrote it down three times, so there could be no mistake.
+shi: 第二 个 问题 。 谁 叫 “ 我 ” ？ | Second question. Who is called Wǒ?
+> Nobody spoke. Then Star pointed. Then everybody did.
+shi: 这些 都 是 “ 我 ” 的 。 | All of these are Wǒ's.
+> He stamped it.
+~mao: 第三 个 问题 ： 几 点 吃 饭 ？ | Third question: what time is dinner?
+> I've thought about that moment a lot. I owned everything. Every book, every song, every hour of sleep in the town.
+wo: 我 不 要 。 这些 都 是 你们 的 。 | I don't want them. These are all yours.
+> They took their jars and went home. It took a long time, because they kept stopping to look inside.
+> In the end there was only him, sitting on a very small chair.
+shi: “ 没有 ” 什么 都 没有 了 。 | None has nothing now.
+> Star went over to look at him.
+xing: 你 几 岁 ？ | How old are you?
+mei: 我 来 的 时候 ， 八 岁 。 | When I came here, I was eight.
+xing: 我 也 八 岁 ！ | I'm eight, too!
+mei: 没有 人 听 我 说话 。 没有 人 看见 我 。 | Nobody listened to me. Nobody saw me.
+mei: 我 想 ， 有 很 多 字 ， 他们 会 看见 我 。 | I thought that if I had a lot of characters, they would see me.
+wo: 你 有 几 个 朋友 ？ | How many friends do you have?
+mei: 零 。 | Zero.
+> He drew it in the air as he said it, very neatly. He was a man who knew his numbers.
+xing: 不 是 零 。 是 一 。 | It isn't zero. It's one.
+> And she sat down on the small chair next to his.
+wo: 明天 来 吃 饭 吧 。 | Come and eat with us tomorrow.
+mei: …… 怎么 去 ？ | …How do I get there?
+> When we got home, Mom was laying the table.
+ma: 今天 怎么样 ？ | How was today?
+wo: 还 可以 。 | Not bad.
+
+## 24 | The one who was here all along | street lantern | 猫狗唱玩歌坐穿它漂亮
+> The jars were open, and things were going home.
+ge: 我们 玩 吧 ！ | Let's play!
+> I looked at big brother. I had never seen his teeth before. He was nine when he sold 玩, "play". He'd sold it to help with the rent.
+ma: 天上 有 星星 ， 家里 有 你 。 | There are stars in the sky, and at home there is you.
+xing: 妈妈 唱歌 了 ！ | Mom's singing!
+> She had an ordinary voice. The whole street came out to listen to it.
+> I was writing the last few on the list when something sat down on my foot.
+!猫 | Write 猫.
+> It was grey with a white front, and it was looking at me as if I were late.
+mao: 你 好 。 | Hello.
+wo: 你 …… 你 是 猫 ！ | You're… you're a cat!
+mao: 二十四 天 了 。 | It's been twenty-four days.
+wo: 你 天天 都 在 这儿 ？ | You've been here every day?
+mao: 天天 都 在 。 我 说话 ， 你 听不见 。 | Every day. I talk, and you can't hear me.
+mao: 你 说 “ 十 ” ， 说 得 很 不 好 。 | You say "ten" very badly.
+> So somebody had been talking the whole time.
+* Go back to any chapter. You can hear the cat now.
+xing: 它 真 漂亮 ！ | It's so beautiful!
+mao: 她 说 得 对 。 | She's right.
+ge: 这儿 还有 一 只 狗 ！ | There's a dog here, too!
+mao: …… | …
+ma: 坐 吧 ， 吃 饭 了 ！ 明天 都 穿 漂亮 衣服 。 | Sit down, dinner's ready! Tomorrow everybody wears something nice.
+> One jar was left: the small one, with the old label. I opened it. It was empty. Whatever had been in there, nobody alive could remember it.
+> And there was one word left in what Grandma had told me.
+@2
+wo: 明天 ？ | Tomorrow?
+nai: 明天 。 | Tomorrow.
+
+## 25 | What she said | road clock | 两钟找正口千最就过着
+!两 | Write 两.
+> 两. Two.
+> I'd known how to say two since my second day. 二: one, two, three. But when there are two of something, two cups, two friends, two o'clock, Chinese uses another word. Nobody had thought to mention it.
+!钟 | Write 钟, "clock".
+> I looked up at the town clock. The smudge was gone.
+wo: 奶奶 ， 请 您 再 说说 那天 的 话 。 | Grandma, please say it again. What you said that day.
+> She put down her cup. And I heard it.
+@1
+@2
+@3
+@4
+@5
+> She had told me everything. On the first night, on the road. The place and the time. If I had known seventy-two characters, I'd have been home for lunch the next day.
+wo: 您 那天 都 说 了 ！ | You told me everything that day!
+nai: 都 说 了 。 你 听不明白 。 | I did. You couldn't understand it.
+nai: 现在 呢 ？ | And now?
+wo: 现在 听明白 了 。 | Now I understand.
+wo: 奶奶 ， 一千 个 “ 谢谢 ” 。 | Grandma, a thousand thank-yous.
+> At ten to two the whole family walked me to the school.
+ma: 我们 家 有 几 口 人 ？ | How many people are there in our family?
+xing: 奶奶 ， 爸爸 ， 妈妈 ， 哥哥 ， 我 ， 二哥 …… 六 口 人 ！ | Grandma, Dad, Mom, brother, me, brother number two… six!
+> Nobody corrected her.
+> None was there, too, a little way off, looking down the road.
+wo: 你 在 找 什么 ？ | What are you looking for?
+mei: 找 …… 家 。 | Home.
+wo: 坐 那个 车 ， 可以 回家 。 | Take that car, and you can go home.
+mei: 我 没有 家 了 。 | I don't have one any more.
+> I knew what to say. I had been carrying it around for twenty-five days.
+wo: 你 不 是 外人 。 这儿 也 是 你 的 家 。 | You are not an outsider. This is your home too.
+> Then I saw that he was going grey at the edges. He had given every character back, and he had never learned a single one. He'd only bought them.
+wo: 你 看 ， 这 是 “ 我 ” 。 你 写 。 | Look, this is "me". Write it.
+!!我 | Show him how. From memory this time.
+> And there was a man there. He was about forty. He looked tired, and he had a kind face. I'd never noticed it. It had never been there.
+mei: 我 …… 我 是 我 。 | I… I'm me.
+xing: 你 叫 什么 名字 ？ | What's your name?
+mei: 正/Zhèng 。 我 叫 正/Zhèng 。 | Zhèng. My name is Zhèng.
+> Then the small angry engine, coming up the road. It was exactly two o'clock.
+> Grandma looked at the driver's seat, the way she must have looked at it every afternoon. I watched her see nothing.
+xing: 我 不 说 “ 再见 ” 。 | I'm not saying "goodbye".
+wo: 不 说 “ 再见 ” 。 那个 车 天天 来 。 | Then don't. That car comes every day.
+> You could watch her work it out.
+xing: …… 明天 见 ？ | …See you tomorrow?
+wo: 明天 见 ！ | See you tomorrow!
+> It was raining in Colombo.
+> I got out in front of my own gate. I held out the fare and said thank you. It came out in the wrong language.
+wo: 谢谢 。 | Thank you.
+> The driver's seat was empty. I'm sure of that. I was looking straight at it.
+siji: 不客气 。 | You're welcome.
+
+## 26 | The empty seat | road day | 左右路远地方南北旁从
+> Tomorrow came. So did the car, two o'clock, outside my gate in Colombo, as if I'd booked it.
+> This time I didn't fall asleep. I sat behind the empty seat and watched the road.
+wo: 你 是 谁 ？ | Who are you?
+~siji: 我 是 …… 爷爷 。 | I'm… Grandpa.
+> He answered. He always answers. It just isn't a word I can hear.
+wo: 你 从 哪儿 来 ？ | Where do you come from?
+siji: 从 很 远 的 地方 来 。 | From somewhere far away.
+!路 | Write 路, "road", and see where he's taking you.
+> The mist ahead pulled apart. There was a road in it, and then there were two.
+siji: 左边 是 你 家 。 右边 …… | Left is your home. Right…
+> He stopped. The engine shook quietly.
+siji: 右边 也 是 我 的 家 。 | Right is my home, too.
+> He said "too". Nobody says "too" by accident.
+wo: 那天 ， 你 在 找 什么 ？ | That day, what were you looking for?
+siji: 我 在 找 一 个 学生 。 | I was looking for a student.
+> So it wasn't a wrong turn.
+xing: 二哥 ！ 你 过来 了 ！ 今天 就 是 明天 ！ | Big brother! You came! Today is tomorrow!
+> She'd had that ready since breakfast.
+siji: 我 天天 从 南边 到 北边 ， 从 北边 到 南边 。 | Every day I drive from south to north, and from north to south.
+> Grandma had come out to meet the car, the way she always does. She was standing right next to the driver's seat.
+nai: 我 旁边 …… 有 人 吗 ？ | Is there… somebody beside me?
+> I looked at the seat. I looked at her.
+wo: …… 有 。 | …Yes.
+mao: 他 是 最 好 的 人 。 你们 都 看不见 。 | He's the best of the lot. And none of you can see him.
+
+## 27 | Who brings the tea? | street day | 跑走站汽马拿放进送动
+> Zhèng had moved into the room over the school. He was good at exactly one thing, which was noticing what things cost. He noticed the tea.
+zheng: 这个 茶 是 谁 送 的 ？ | Who sends this tea?
+nai: 不 知道 。 天天 都 有 。 | I don't know. It's there every day.
+> So the next day we hid behind the school wall: Star, Zhèng, the cat and me.
+mao: 不要 动 。 | Don't move.
+> Two o'clock. The engine. The car stopped where it always stops. Then a tin of tea came out of it, by itself, at about the height of a man's hand.
+xing: 他 拿 着 茶 呢 ！ | He's holding tea!
+> The tin was set down on the step, very gently. The lid was put straight. Then nothing happened for a while. Somebody was standing there. Somebody was looking at the house.
+!跑 | Write 跑, "run"!
+xing: 站住 ！ 不要 走 ！ | Stop! Don't go!
+> The car went. We ran. I'm not built for it.
+wo: 我 马上 …… 马上 …… | I'm just… just coming…
+xing: 汽车 走 了 。 | The car's gone.
+> We walked back. The tin was still there, with a lion on the lid.
+wo: 他 天天 来 送 茶 。 他 放 在 这儿 ， 看看 我们 家 ， 就 走 了 。 | He comes every day to bring tea. He puts it here, takes a look at our house, and goes.
+> Zhèng didn't say anything. He had gone the colour of paper.
+> The next afternoon Grandma put on her good shoes. She stood on the step and spoke to the road.
+nai: 请 进 ， 请 坐 。 | Please come in. Please sit down.
+> She held the gate open for a long time.
+
+## 28 | Page 1,027 | shelf store | 京图馆楼门票场店网页
+> If you've lost a character, there is a place you go. It's in Beijing, it has nine floors, and you need a ticket.
+siji: 去 哪儿 ？ 车站 ？ 机场 ？ | Where to? The station? The airport?
+wo: 北京 。 | Beijing.
+siji: …… 远 。 | …That's far.
+> It was far.
+xing: 这个 书店 真 大 ！ | What a big bookshop!
+wo: 这 不 是 书店 ， 是 图书馆 。 | It isn't a bookshop. It's a library.
+!门 | Write 门, "door".
+xing: 我 有 票 ！ 我们 有 票 ！ | I've got the tickets! We've got tickets!
+guan: 请问 ， 你们 找 什么 ？ | Can I help you find something?
+wo: 找 一 个 字 。 | We're looking for a character.
+guan: 什么 字 ？ | Which one?
+wo: 不 知道 。 | We don't know.
+> She must get that a lot.
+guan: 九 楼 。 | Ninth floor.
+> On the ninth floor there is one book. It's the size of a bed, and every character there has ever been is in it, one to a line. We shared out the pages.
+xing: 第八百 页 ， 没有 。 | Page 800, nothing.
+mao: 网上 呢 ？ | What about online?
+> The internet had four million pictures of cats. He said it was a good start.
+> On page 1,027 there was a hole. Somebody had cut it out with a small sharp knife, very neatly. It was exactly one character wide.
+xing: 这个 字 没有 了 。 | This character is gone.
+> There was a receipt in the hole.
+= 卖 字 一 个 ， 九十九 元 。 | Sold: one character, 99 yuan.
+> It was signed with the same smudge, twice. The other name on it was 没有.
+> Zhèng was looking at his shoes.
+
+## 29 | Six bowls | room night | 身体笑累饿渴忘记慢快
+> We got back late.
+xing: 我 累 了 ， 饿 了 ， 渴 了 ！ | I'm tired and I'm hungry and I'm thirsty!
+ma: 慢 一点儿 吃 。 | Eat a bit slower.
+> Grandma had laid the table. I sat down, and then I counted the bowls. Six.
+> There had always been one more, at the end.
+wo: 奶奶 ， 那个 呢 ？ | Grandma, where's the other one?
+nai: 哪个 ？ | Which other one?
+> She wasn't being careful any more. She didn't know.
+ma: 她 天天 忘记 一点儿 。 | She forgets a little more every day.
+nai: 我 身体 很 好 ！ | There's nothing wrong with me!
+> A character that's gone doesn't leave all at once. First you lose the word. Then you lose what it was for.
+> Later I found her on the front step, in the dark.
+nai: 我 忘 了 他 的 名字 。 | I've forgotten his name.
+nai: 我 没 忘记 他 的 笑 。 | I haven't forgotten his laugh.
+!笑 | Write 笑, "to laugh", for her.
+> A long way off, out on the road, somebody laughed.
+> To be honest, it was a terrible laugh. It sounded like his engine.
+nai: 他 笑 了 ！ 是 他 ！ | He's laughing! That's him!
+mao: 快 ！ 快 一点儿 ！ | Quick! We need to be quicker.
+> He'd never hurried for anything in his life. I went to get my shoes.
+
+## 30 | Question three | shelf day | 考试教答难错准备重假
+> There's one office in the country that can give a character back. It gives nothing without an exam. On the door it said HSK, Level 1.
+shi: 考试 很 重要 ！ 我 教 你 。 | Exams are important! I'll teach you.
+mao: 考试 不 重要 。 吃 饭 重要 。 | Exams aren't important. Dinner is important.
+hai: 老师 不 在 ！ 放假 ！ 放假 ！ | The teacher's away! Holiday! Holiday!
+> There was a small room, a small desk and a very old examiner.
+kao: 准备 好 了 吗 ？ | Are you ready?
+wo: 没有 。 | No.
+!考 | Write 考, "to take a test". It's too late to leave now.
+kao: 第一 个 问题 ： “ 四 ” 是 “ 十 ” 吗 ？ | Question one. Is "four" "ten"?
+> I have fallen down ten stairs for this.
+wo: 四 是 四 ， 十 是 十 。 | Four is four, ten is ten.
+kao: 对 。 第二 个 问题 ： 一 点 和 三 点 中间 是 几 点 ？ | Correct. Question two. What comes between one o'clock and three o'clock?
+wo: 两 点 ！ 不 是 二 点 ， 是 两 点 ！ | 两点! Not 二点! 两点!
+kao: 对 。 第三 个 问题 ： 爸爸 的 爸爸 叫 什么 ？ | Correct. Question three. What do you call your father's father?
+> I opened my mouth.
+> I know this one. He had a moustache, and he taught me to hold a cricket bat. I have a word for him in all three of my languages. I went to get the fourth one, and there was a hole where it should have been.
+wo: …… | …
+kao: 错 了 。 | Wrong.
+> He closed his folder. He didn't look surprised.
+kao: 这个 问题 很 难 。 没有 人 答 对 。 | It's a hard question. Nobody ever gets it right.
+> Two out of three. I'd failed, and I ran all the way back to the car. Because now I knew what we were looking for.
+
+## 31 | The last row | hill wind | 山树花毛球肉洗风净干
+> People say that before there was paper, the first characters were cut into the rock at the top of the mountain. It's a nice story. It's also a very steep mountain.
+xing: 山 上 有 花 ， 有 树 ！ | There are flowers up here, and trees!
+mao: 风 太 大 ， 我 的 毛 …… 有 肉 吗 ？ | It's too windy. My fur… Is there any meat?
+xing: 我 的 球 ！ | My ball!
+> Everybody looked at me. Old habits.
+> At the top there was a wall of stone, as long as a street, black with years of mud.
+!洗 | Write 洗, "to wash", and start scrubbing.
+xing: 干净 了 ！ | It's clean!
+> Under the mud there were characters. Rows and rows of them. 我, 你, 好, 他, 她. Ten to a row. It was my list. It was my list, in my order.
+> I followed it with my finger. Numbers. Family. Days. Food. Snow. 了. The cat, who looked away modestly. All the way down to the very last one in the very last row.
+> The last one was broken. Only the top half was left: 父. It's an old way of writing "father". Something had been standing underneath it, holding it up.
+wo: 爸爸 的 爸爸 …… | Father's father…
+> Nobody had the rest of it.
+> Then Zhèng sat down on a rock, very suddenly, like a man who has been carrying something up a mountain.
+
+## 32 | What it cost | hill dusk | 等帮别告诉比跟用介绍
+zheng: 我 要 告诉 你们 一 件 事 。 | There's something I have to tell you.
+zheng: 那 年 ， 有 一 个 人 来 找 我 。 他 说 ， 孩子 病 了 ， 要 用 钱 。 | That year a man came to see me. He said a child was ill, and they needed money.
+> Star stopped bouncing her ball.
+zheng: 我 说 ， 你 有 什么 字 ？ | I said, what characters do you have?
+zheng: 他 说 …… | He said…
+> He had to start again.
+zheng: 他 说 ： “ 别的 字 ， 家里 都 要 用 。 这个 字 ， 是 我 的 。 ” | He said, "The family needs the others. This one is just mine."
+> So he had sold the only word in the house that belonged to nobody but him.
+zheng: 他 说 ： “ 别 告诉 她 。 ” | He said, "Don't tell her."
+xing: 那个 孩子 …… 是 我 吗 ？ | That child… was it me?
+zheng: 是 你 。 | It was you.
+> Nobody spoke for a long time. Not even the cat.
+zheng: 我 有 四千 个 字 ， 他 只有 一 个 。 他 比 我 有 钱 。 | I had four thousand characters, and he only had one. He was richer than me.
+!等 | Write 等, "to wait".
+wo: 他 天天 两 点 来 ， 在 外边 等 。 奶奶 也 在 等 。 | He comes at two every day and waits outside. Grandma is waiting, too.
+> Seven years. The two of them had been waiting for each other every afternoon, three steps apart.
+xing: 我 要 帮 他 ！ 明天 两 点 ， 我 跟 你 去 。 | I'm going to help him! Tomorrow at two, I'm coming with you.
+wo: 好 。 明天 ， 我 来 介绍 。 | All right. Tomorrow I'll do the introductions.
+
+## 33 | Is | road sunset | 爷行差次坏
+> The last list was short.
+xing: 差 五 分 两 点 ！ | Five minutes to two!
+> The whole street had come. Grandma was wearing her good coat. She didn't know why. She said it seemed like the day for it.
+nai: 我们 在 等 谁 ？ | Who are we waiting for?
+xing: 等 一 个 好人 。 | A good man.
+> The small angry engine came up the road and stopped where it always stops. The seat was empty, the way it's always empty.
+> It had taken me three hundred and twenty-four characters to get here.
+!爷 | Write 爷. The father on top, and somebody underneath, holding him up.
+> First the hands, on the handlebars. Then a cap, the twin of the one behind my door. Then an old man with a terrible moustache, who hadn't been looked at for seven years and didn't know what to do with his face.
+xing: 爷爷 ！ | Grandpa!
+> Grandma didn't run. She walked round the car and stopped in front of him, and looked, for about as long as she had once looked at me.
+nai: 你 老 了 。 | You've got old.
+siji: 你 也 老 了 。 | So have you.
+nai: 吃 饭 了 吗 ？ | Have you eaten?
+siji: 还 没 吃 。 | Not yet.
+nai: 回家 吃 饭 。 | Come home and eat.
+siji: 这个 车 坏 了 三 次 …… | This car broke down three times…
+> He'd had seven years to think of something better to say. I liked him very much.
+> Mom counted the bowls out loud.
+ma: 我们 家 有 几 口 人 ？ | How many people are there in our family?
+xing: 七 口 ！ | Seven!
+mao: …… | …
+xing: 八 口 ！ | Eight!
+> Zhèng was standing outside the gate, looking for something to look at.
+nai: 九 口 。 你 也 来 坐 。 | Nine. You come and sit down, too.
+> There was a bowl at the end of the table, and there was somebody behind it.
+nai: 那 是 爷爷 的 。 | That is Grandpa's.
+> 是. It can mean "is". It can also mean "was".
+> Now I knew which.
+wo: 明天 两 点 ， 行 吗 ？ | Two o'clock tomorrow, all right?
+siji: 行 。 明天 见 。 | All right. See you tomorrow.

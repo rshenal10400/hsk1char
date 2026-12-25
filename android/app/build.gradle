@@ -10,7 +10,7 @@ android {
         minSdk 24
         targetSdk 34
         versionCode build
-        versionName "1.0.${build}"
+        versionName "2.0.${build}"
     }
     // The app's pages, data and audio live in /app at the top of the repo.
     sourceSets.main.assets.srcDirs = [layout.buildDirectory.dir('web').get().asFile]

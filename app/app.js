@@ -8,7 +8,7 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 
 /* ---------- saved state ---------- */
 const KEY = 'hsk1char.v1';
-const fresh = () => ({ st: {}, log: {}, today: null, set: { per: 10, list: 'all', py: true, auto: true, rate: 1, remind: '' } });
+const fresh = () => ({ st: {}, log: {}, today: null, novel: { read: {}, pos: {} }, set: { per: 10, list: 'all', py: true, en: false, auto: true, rate: 1, remind: '' } });
 let S = fresh();
 try { const o = JSON.parse(localStorage.getItem(KEY)); if (o && o.st) S = { ...S, ...o, set: { ...S.set, ...o.set } }; } catch (e) { }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
@@ -45,6 +45,7 @@ const I = {
   x: '<path d="M6 6l12 12M18 6L6 18"/>', pen: '<path d="M4 20l1-4L16.5 4.5l3 3L8 19z"/>',
   today: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/>',
   all: '<rect x="4" y="4" width="16" height="16"/><path d="M12 4v16M4 12h16"/>',
+  book: '<path d="M12 6.5C10 5 7 4.500 4 4.800V18c3-.3 6 .2 8 1.700 2-1.500 5-2 8-1.700V4.800c-3-.3-6 .2-8 1.700zM12 6.500V19.700"/>',
   set: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>'
 };
 const icon = k => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
@@ -111,26 +112,26 @@ let tab = 'today', session = null;
 function render() {
   if (session) return session.draw();
   tabs.hidden = false;
-  tabs.innerHTML = [['today', 'Today'], ['all', 'Characters'], ['set', 'Settings']].map(([k, t]) => `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ''}>${icon(k)}${t}</button>`).join('');
-  ({ today: drawToday, all: drawAll, set: drawSet })[tab](); view.scrollTop = 0;
+  tabs.innerHTML = [['today', 'Today'], ['book', 'Story'], ['all', 'Characters'], ['set', 'Settings']].map(([k, t]) => `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ''}>${icon(k)}${t}</button>`).join('');
+  ({ today: drawToday, book: drawBook, all: drawAll, set: drawSet })[tab](); view.scrollTop = 0;
 }
 function drawToday() {
   const cs = todaySet(), left = cs.filter(x => !S.st[x.c]), rev = due(), L = list(), k = learned().length, per = S.set.per;
   const before = k - cs.filter(x => S.st[x.c]).length, n = Math.floor(before / per) + 1, total = Math.ceil(L.length / per);
-  let h;
-  if (!cs.length) h = `<h1>All ${L.length} characters learned</h1><p class="soft">Keep reviewing and they will stay with you.</p>`;
-  else h = `<p class="soft">Day ${n} of ${total}</p><h1>${left.length ? esc(HSK.themes[Math.floor(cs[0].i / 10)]) : 'Done for today'}</h1>
-    <div class="sheet10">${cs.map(x => `<button class="sq ${S.st[x.c] ? 'done' : ''}" data-open="${x.c}" aria-label="${x.c} ${x.p}">${glyph(x.c)}</button>`).join('')}</div>`;
-  h += '<div class="stack" style="margin-top:16px">';
-  if (rev.length) h += `<button class="btn ${left.length ? '' : 'go'}" id="rev">Review ${rev.length} character${rev.length > 1 ? 's' : ''}</button>`;
-  if (left.length) h += `<button class="btn go" id="learn">${left.length < cs.length ? 'Continue: ' : 'Learn '}${left.length} new character${left.length > 1 ? 's' : ''}</button>`;
-  else if (cs.length && k < L.length) h += `<button class="btn" id="more">Learn ${Math.min(per, L.length - k)} more today</button>`;
-  h += `</div><h2>Progress</h2><div class="bar" role="img" aria-label="${k} of ${L.length} learned"><i style="width:${k / L.length * 100}%"></i></div>
+  const nx = nextChapter(), begun = wasRead(0), pic = nx || CH[cs.length ? DAYOF[(left[0] || cs[cs.length - 1]).c] : CH.length - 1];
+  const do_ = [];
+  if (nx) do_.push([nx.k ? `Read chapter ${nx.k}: ${esc(nx.t)}` : 'Start the story', () => openChapter(nx.k)]);
+  if (rev.length) do_.push([`Review ${rev.length} character${rev.length > 1 ? 's' : ''}`, () => startReview(rev)]);
+  if (left.length) do_.push([`${left.length < cs.length ? 'Continue: ' : 'Learn '}${left.length} new character${left.length > 1 ? 's' : ''}`, () => startLearn(left)]);
+  else if (cs.length && k < L.length) do_.push([`Learn ${Math.min(per, L.length - k)} more today`, () => { S.today = { ...S.today, cs: L.filter(x => !S.st[x.c]).slice(0, per).map(x => x.c) }; save(); render(); }]);
+  const h1 = !begun && !k ? 'Hanzi Country' : !cs.length ? `All ${L.length} characters learned` : left.length ? esc(HSK.themes[Math.floor(cs[0].i / 10)]) : 'Done for today';
+  view.innerHTML = `<div class="ban">${scene(pic, x => !!S.st[x])}</div><p class="soft">${!begun && !k ? 'A novel you unlock by memorising characters' : cs.length ? `Day ${n} of ${total}` : 'Keep reviewing and they will stay with you'}</p><h1 class="ttl">${h1}</h1>
+    ${!begun ? `<p class="blurb">${TITLE}</p>` : ''}<div class="stack">${do_.map(([t], i) => `<button class="btn ${i ? '' : 'go'}" data-do="${i}">${t}</button>`).join('')}</div>
+    ${begun ? msgHtml() : ''}
+    ${cs.length ? `<h2>${left.length ? 'Today’s characters' : 'Learned today'}</h2><div class="sheet10">${cs.map(x => `<button class="sq ${S.st[x.c] ? 'done' : ''}" data-open="${x.c}" aria-label="${x.c} ${x.p}">${glyph(x.c)}</button>`).join('')}</div>` : ''}
+    <h2>Progress</h2><div class="bar" role="img" aria-label="${k} of ${L.length} learned"><i style="width:${k / L.length * 100}%"></i></div>
     <div class="stats"><div><b>${k}</b><span>of ${L.length} learned</span></div><div><b>${L.filter(x => S.st[x.c] && S.st[x.c].b >= 4).length}</b><span>well known</span></div><div><b>${streak()}</b><span>day${streak() === 1 ? '' : 's'} in a row</span></div></div>`;
-  view.innerHTML = h;
-  if ($('#learn')) $('#learn').onclick = () => startLearn(left);
-  if ($('#rev')) $('#rev').onclick = () => startReview(rev);
-  if ($('#more')) $('#more').onclick = () => { S.today = { ...S.today, cs: L.filter(x => !S.st[x.c]).slice(0, per).map(x => x.c) }; save(); render(); };
+  view.querySelectorAll('[data-do]').forEach(b => b.onclick = do_[+b.dataset.do][1]);
 }
 let find = '';
 const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -150,7 +151,8 @@ function drawSet() {
   view.innerHTML = `<h1>Settings</h1>
   <label class="field">New characters a day<select id="per">${[5, 10, 15, 20].map(n => opt(n, s.per, n)).join('')}</select></label>
   <label class="field">Character list<select id="list">${opt('all', s.list, 'Both lists (325)')}${opt('exam', s.list, '2026 exam syllabus (246)')}${opt('2021', s.list, '2021 standard (300)')}</select></label>
-  <label class="field">Show pinyin on sentences<input type="checkbox" id="py" ${s.py ? 'checked' : ''}></label>
+  <label class="field">Show pinyin<input type="checkbox" id="py" ${s.py ? 'checked' : ''}></label>
+  <label class="field">Show English under the story<input type="checkbox" id="en" ${s.en ? 'checked' : ''}></label>
   <label class="field">Play sound automatically<input type="checkbox" id="auto" ${s.auto ? 'checked' : ''}></label>
   <label class="field">Audio speed<select id="rate">${opt(.75, s.rate, 'Slow')}${opt(1, s.rate, 'Normal')}</select></label>
   ${N ? `<label class="field">Daily reminder<input type="checkbox" id="rem" ${s.remind ? 'checked' : ''}></label>${s.remind ? `<label class="field">Remind me at<input type="time" id="rtime" value="${s.remind}"></label>` : ''}` : ''}
@@ -161,10 +163,11 @@ function drawSet() {
   <h2>Good to know</h2><div class="credits"><p>The first 246 characters are the recognition list for HSK 1 in the 2026 exam syllabus. The other 79 are in Level 1 of the 2021 HSK 3.0 standard only.</p>
   <p>一 and 不 change tone before other words. The pinyin in words and sentences shows the tone you actually say.</p>
   <p>The “Picture it” lines are memory tricks, not the real history of the characters.</p>
-  <p>Single characters and many words are human recordings: Audio-CMN (CC BY-SA 4.0), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. The other words and all sentences use a computer voice: Kokoro v1.1-zh (Apache 2.0).</p>
+  <p>The story and its pictures were made for this app with Claude. No native speaker has checked the Chinese yet.</p>
+  <p>Single characters and many words are human recordings: Audio-CMN (CC BY-SA 4.0), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. The other words, all sentences and everyone in the story use computer voices: Kokoro v1.1-zh (Apache 2.0).</p>
   <p>Stroke order: Make Me a Hanzi and Hanzi Writer, from fonts by Arphic Technology (Arphic Public License).</p></div>`;
   const set = (id, k, f) => { const el = $('#' + id); if (el) el.onchange = () => { s[k] = f(el); save(); if (k === 'remind') { remind(); render(); } }; };
-  set('per', 'per', e => +e.value); set('list', 'list', e => e.value); set('py', 'py', e => e.checked); set('auto', 'auto', e => e.checked); set('rate', 'rate', e => +e.value);
+  set('per', 'per', e => +e.value); set('list', 'list', e => e.value); set('py', 'py', e => e.checked); set('en', 'en', e => e.checked); set('auto', 'auto', e => e.checked); set('rate', 'rate', e => +e.value);
   set('rem', 'remind', e => e.checked ? '19:00' : ''); set('rtime', 'remind', e => e.value || '19:00');
   const bk = $('#bk'), msg = t => $('#bmsg').textContent = t;
   $('#copy').onclick = async () => { bk.value = JSON.stringify(S); if (N) N.copy(bk.value); else { bk.select(); try { await navigator.clipboard.writeText(bk.value); } catch (e) { document.execCommand('copy'); } } msg('Copied.'); };
@@ -195,8 +198,9 @@ function startLearn(cs) {
   };
   const finish = () => {
     session.draw = () => {
-      view.innerHTML = `<div class="q"><h1>${cs.length} new characters learned</h1><p class="soft" style="margin-top:8px">You will see them again tomorrow, then at longer and longer gaps.</p></div><div class="sheet10">${cs.map(x => `<div class="sq done">${glyph(x.c)}</div>`).join('')}</div><button class="btn go" id="done">Finish</button>`;
-      $('#done').onclick = end;
+      const nx = nextChapter(), got = cs.map(x => x.c).join('');
+      view.innerHTML = `<div class="q"><h1>${cs.length} new characters learned</h1><p class="soft" style="margin-top:8px">You will see them again tomorrow, then at longer and longer gaps.</p></div>${wasRead(0) ? msgHtml({ fresh: got }) : `<div class="sheet10">${cs.map(x => `<div class="sq done">${glyph(x.c)}</div>`).join('')}</div>`}<div class="stack">${nx ? `<button class="btn go" id="readit">${nx.k ? `Read chapter ${nx.k}` : 'Start the story'}</button>` : ''}<button class="btn ${nx ? '' : 'go'}" id="done">${nx ? 'Later' : 'Finish'}</button></div>`;
+      reveal(view); $('#done').onclick = end; if (nx) $('#readit').onclick = () => { end(); openChapter(nx.k); };
     }; session.draw();
   };
   begin(() => { }); go();
@@ -264,9 +268,7 @@ function startReview(cs) {
 }
 
 /* ---------- called by Android ---------- */
-window.appBack = () => { if (stack.length) closeSheet(); else if (session) end(); else if (tab !== 'today') { tab = 'today'; render(); } else return false; return true; };
+window.appBack = () => { if (stack.length) closeSheet(); else if (R) closeReader(); else if (session) end(); else if (tab !== 'today') { tab = 'today'; render(); } else return false; return true; };
 window.reminderDenied = () => { S.set.remind = ''; save(); if (tab === 'set' && !session) { render(); $('#bmsg').textContent = 'Reminders need permission to send notifications. You can allow it in your phone settings.'; } };
 let shown = day();
-document.addEventListener('visibilitychange', () => { if (!document.hidden && day() !== shown) { shown = day(); if (!session && !stack.length) render(); } });
-if (!N && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
-render();
+document.addEventListener('visibilitychange', () => { if (!document.hidden && day() !== shown) { shown = day(); if (!session && !stack.length && !R) render(); } });

@@ -60,6 +60,12 @@ if __name__=='__main__':
             for t,p in s[0]:
                 if p: a+=t;b+=p+"|"
                 else: segs.append((a,b));a=b=''
+    S=H/'story_clips.json'
+    for c in (json.load(open(S)).values() if S.exists() else ()):   # the novel: quotes don't break a phrase, everything else does
+        a=b=''
+        for t,p in c['k']+[['。','']]:
+            if p: a+=t;b+=p+"|"
+            elif t not in '“”': segs.append((a,b));a=b=''
     for a,b in segs:
         if not a: continue
         parts=b.strip('|').split('|')

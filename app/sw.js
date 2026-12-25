@@ -1,5 +1,5 @@
 // Only used when the app folder is served as a website. Change V to push an update.
-const V = 'hsk1char-1', CORE = ['./', 'style.css', 'app.js', 'data.js', 'strokes.js', 'hanzi-writer.min.js', 'manifest.webmanifest', 'icon-192.png'];
+const V = 'hsk1char-2', CORE = ['./', 'style.css', 'app.js', 'novel.js', 'scene.js', 'story.js', 'data.js', 'strokes.js', 'hanzi-writer.min.js', 'manifest.webmanifest', 'icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

@@ -1,0 +1,19 @@
+{
+"hero":     {"sid":98,"alt":78,"pace":0.88},
+"star":     {"sid":39,"alt":23,"pace":0.92,"pitch":1.08},
+"grandma":  {"sid":57,"alt":13,"pace":0.80,"pitch":0.94},
+"mom":      {"sid":47,"alt":55,"pace":0.90},
+"dad":      {"sid":90,"alt":84,"pace":0.88,"pitch":0.90},
+"brother":  {"sid":78,"alt":98,"pace":0.92,"pitch":1.17},
+"teacher":  {"sid":84,"alt":90,"pace":0.86},
+"none":     {"sid":68,"alt":63,"pace":0.84},
+"cat":      {"sid":52,"alt":47,"pace":0.88,"pitch":0.78},
+"driver":   {"sid":63,"alt":68,"pace":0.76,"pitch":0.94},
+"doctor":   {"sid":99,"alt":77,"pace":1.0},
+"clerk":    {"sid":55,"alt":52,"pace":0.94},
+"boy":      {"sid":54,"alt":23,"pace":0.94},
+"kids":     {"sid":39,"alt":54,"pace":0.94,"mix":[54,23]},
+"amma":     {"sid":28,"alt":52,"pace":0.90,"fx":"highpass=f=380,lowpass=f=3100"},
+"librarian":{"sid":13,"alt":57,"pace":0.86},
+"examiner": {"sid":72,"alt":68,"pace":0.80,"pitch":0.95}
+}
